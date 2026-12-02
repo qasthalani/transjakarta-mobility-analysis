@@ -61,7 +61,7 @@ Transjakarta menerapkan sistem *tap-in* dan *tap-out* menggunakan kartu pembayar
 
 ## Dashboard
 
-![Dashboard Transjakarta](Transjakarta_Dashboard_Analysis.pdf)
+![Dashboard Transjakarta](dashboard/Transjakarta_Dashboard_Analysis.png)
 
 🔗 [**Link Dashboard**](https://datastudio.google.com/reporting/20b4dd77-bf11-4d56-bff3-82f2787f07b3)
 
