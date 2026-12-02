@@ -63,7 +63,7 @@ Transjakarta menerapkan sistem *tap-in* dan *tap-out* menggunakan kartu pembayar
 
 ![Dashboard Transjakarta](dashboard/Transjakarta_Dashboard_Analysis.png)
 
-🔗 [**Link Dashboard**](https://datastudio.google.com/reporting/20b4dd77-bf11-4d56-bff3-82f2787f07b3)
+[**Link Dashboard**](https://datastudio.google.com/reporting/20b4dd77-bf11-4d56-bff3-82f2787f07b3)
 
 ### Ringkasan KPI
 
@@ -181,5 +181,5 @@ Hampir separuh penumpang memakai kartu DKI, sedangkan pembayaran via aplikasi (*
 
 ## Author
 
-**[Nama kamu]**
-🔗 [LinkedIn](https://www.linkedin.com/in/qasthalani/) • 📧 [Email](qasthalaani@gmail.com) • 💻 [GitHub](github.com/qasthalani/)
+**Nabilah Yasmin Qasthalani**
+[LinkedIn](https://www.linkedin.com/in/qasthalani/) • [Email](qasthalaani@gmail.com) • [GitHub](github.com/qasthalani/)
