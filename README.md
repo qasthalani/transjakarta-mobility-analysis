@@ -36,7 +36,7 @@ Transjakarta menerapkan sistem *tap-in* dan *tap-out* menggunakan kartu pembayar
 
 > **Catatan:** pada analisis ini, "jumlah penumpang" dihitung dari jumlah transaksi (tap-in), bukan jumlah individu unik.
 
-## 🛠️ Tools & Library
+## Tools & Library
 
 | Tahap | Tools |
 |---|---|
@@ -44,7 +44,7 @@ Transjakarta menerapkan sistem *tap-in* dan *tap-out* menggunakan kartu pembayar
 | Eksplorasi visual | Matplotlib, Seaborn |
 | Dashboard | Google Looker Studio/Google Data Studio|
 
-## 🔄 Alur Pengerjaan
+## Alur Pengerjaan
 
 1. **Data Understanding**: memahami struktur dan atribut dataset.
 2. **Data Preprocessing**
@@ -59,7 +59,7 @@ Transjakarta menerapkan sistem *tap-in* dan *tap-out* menggunakan kartu pembayar
 4. **Visualisasi Data**: eksplorasi dengan Matplotlib dan dashboard interaktif di Looker Studio.
 5. **Insight & Rekomendasi.**
 
-## 📊 Dashboard
+## Dashboard
 
 ![Dashboard Transjakarta](Transjakarta_Dashboard_Analysis.pdf)
 
@@ -74,7 +74,7 @@ Transjakarta menerapkan sistem *tap-in* dan *tap-out* menggunakan kartu pembayar
 | Total penumpang jam sibuk pagi (05.00–09.00) | 13.866 |
 | Total penumpang jam sibuk sore (16.00–20.00) | 12.805 |
 
-## 🔍 Temuan Utama
+## Temuan Utama
 
 ### 1. Layanan: Transjakarta vs JakLingko
 | Layanan | Jumlah Transaksi |
@@ -155,7 +155,7 @@ Hampir separuh penumpang memakai kartu DKI, sedangkan pembayaran via aplikasi (*
 └── README.md
 ```
 
-## ▶️ Cara Menjalankan
+## Cara Menjalankan
 
 1. Clone repository ini
    ```bash
@@ -172,14 +172,14 @@ Hampir separuh penumpang memakai kartu DKI, sedangkan pembayaran via aplikasi (*
    jupyter notebook notebook/transjakarta_analysis.ipynb
    ```
 
-## ⚠️ Keterbatasan
+## Keterbatasan
 
 - Data hanya mencakup **satu bulan** (April 2023), sehingga pola musiman belum terlihat.
 - "Jumlah penumpang" dihitung dari **transaksi**, bukan penumpang unik.
 - Sebanyak 2.549 baris (±6,7%) dihapus karena missing value pada koridor atau data tap-out.
 - Klasifikasi layanan JakLingko didasarkan pada awalan `JAK` pada `corridorID`.
 
-## 👤 Author
+## Author
 
 **[Nama kamu]**
 🔗 [LinkedIn](https://www.linkedin.com/in/qasthalani/) • 📧 [Email](qasthalaani@gmail.com) • 💻 [GitHub](github.com/qasthalani/)
