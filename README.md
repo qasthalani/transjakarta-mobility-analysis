@@ -181,5 +181,4 @@ Hampir separuh penumpang memakai kartu DKI, sedangkan pembayaran via aplikasi (*
 
 ## Author
 
-**Nabilah Yasmin Qasthalani**
-[LinkedIn](https://www.linkedin.com/in/qasthalani/) • [Email](qasthalaani@gmail.com) • [GitHub](github.com/qasthalani/)
+**Nabilah Yasmin Qasthalani** • [LinkedIn](https://www.linkedin.com/in/qasthalani/) • [Email](qasthalaani@gmail.com) • [GitHub](github.com/qasthalani/)
